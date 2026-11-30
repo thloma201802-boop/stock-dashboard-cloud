@@ -1,24 +1,36 @@
 [
   {
-    "factor": "volume",
-    "name": "成交量confirm",
-    "horizon": "short",
-    "horizon_days": 10,
-    "events": 5611,
-    "hit_rate_pct": 49.5,
-    "avg_return_when_fired_pct": 0.2,
-    "avg_return_baseline_pct": 0.56,
-    "edge_pct": -0.36,
-    "weak": true
-  },
-  {
     "factor": "sma_cross",
     "name": "均線黃金/死亡交叉",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 633,
-    "hit_rate_pct": 52.4,
-    "avg_return_when_fired_pct": 1.01,
+    "events": 632,
+    "hit_rate_pct": 52.7,
+    "avg_return_when_fired_pct": 1.06,
+    "avg_return_baseline_pct": 1.36,
+    "edge_pct": -0.3,
+    "weak": true
+  },
+  {
+    "factor": "volume",
+    "name": "成交量confirm",
+    "horizon": "short",
+    "horizon_days": 10,
+    "events": 5608,
+    "hit_rate_pct": 49.5,
+    "avg_return_when_fired_pct": 0.19,
+    "avg_return_baseline_pct": 0.55,
+    "edge_pct": -0.36,
+    "weak": true
+  },
+  {
+    "factor": "relative_strength",
+    "name": "相對大盤強弱",
+    "horizon": "medium",
+    "horizon_days": 20,
+    "events": 22404,
+    "hit_rate_pct": 53.4,
+    "avg_return_when_fired_pct": 1.0,
     "avg_return_baseline_pct": 1.36,
     "edge_pct": -0.36,
     "weak": true
@@ -28,23 +40,11 @@
     "name": "週線趨勢",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 19654,
+    "events": 19525,
     "hit_rate_pct": 52.9,
-    "avg_return_when_fired_pct": 1.0,
+    "avg_return_when_fired_pct": 0.97,
     "avg_return_baseline_pct": 1.36,
-    "edge_pct": -0.36,
-    "weak": true
-  },
-  {
-    "factor": "relative_strength",
-    "name": "相對大盤強弱",
-    "horizon": "medium",
-    "horizon_days": 20,
-    "events": 22437,
-    "hit_rate_pct": 53.4,
-    "avg_return_when_fired_pct": 1.0,
-    "avg_return_baseline_pct": 1.36,
-    "edge_pct": -0.36,
+    "edge_pct": -0.39,
     "weak": true
   },
   {
@@ -52,11 +52,11 @@
     "name": "均線多空排列",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 18869,
+    "events": 18830,
     "hit_rate_pct": 53.0,
-    "avg_return_when_fired_pct": 0.89,
+    "avg_return_when_fired_pct": 0.88,
     "avg_return_baseline_pct": 1.36,
-    "edge_pct": -0.47,
+    "edge_pct": -0.48,
     "weak": true
   },
   {
@@ -64,10 +64,10 @@
     "name": "布林通道",
     "horizon": "short",
     "horizon_days": 10,
-    "events": 3462,
+    "events": 3461,
     "hit_rate_pct": 51.3,
-    "avg_return_when_fired_pct": 0.05,
-    "avg_return_baseline_pct": 0.56,
+    "avg_return_when_fired_pct": 0.06,
+    "avg_return_baseline_pct": 0.55,
     "edge_pct": -0.5,
     "weak": true
   },
@@ -76,11 +76,11 @@
     "name": "MACD交叉",
     "horizon": "short",
     "horizon_days": 10,
-    "events": 2782,
-    "hit_rate_pct": 48.9,
-    "avg_return_when_fired_pct": -0.15,
-    "avg_return_baseline_pct": 0.56,
-    "edge_pct": -0.71,
+    "events": 2792,
+    "hit_rate_pct": 48.7,
+    "avg_return_when_fired_pct": -0.19,
+    "avg_return_baseline_pct": 0.55,
+    "edge_pct": -0.74,
     "weak": true
   },
   {
@@ -91,8 +91,8 @@
     "events": 3278,
     "hit_rate_pct": 48.1,
     "avg_return_when_fired_pct": -0.31,
-    "avg_return_baseline_pct": 0.56,
-    "edge_pct": -0.86,
+    "avg_return_baseline_pct": 0.55,
+    "edge_pct": -0.87,
     "weak": true
   },
   {
@@ -100,11 +100,11 @@
     "name": "RSI超買超賣",
     "horizon": "short",
     "horizon_days": 10,
-    "events": 3824,
-    "hit_rate_pct": 48.6,
-    "avg_return_when_fired_pct": -1.01,
-    "avg_return_baseline_pct": 0.56,
-    "edge_pct": -1.57,
+    "events": 3795,
+    "hit_rate_pct": 48.8,
+    "avg_return_when_fired_pct": -1.03,
+    "avg_return_baseline_pct": 0.55,
+    "edge_pct": -1.58,
     "weak": true
   },
   {
@@ -112,11 +112,11 @@
     "name": "RSI背離",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 6998,
-    "hit_rate_pct": 47.6,
-    "avg_return_when_fired_pct": -0.98,
+    "events": 6977,
+    "hit_rate_pct": 47.7,
+    "avg_return_when_fired_pct": -0.95,
     "avg_return_baseline_pct": 1.36,
-    "edge_pct": -2.34,
+    "edge_pct": -2.31,
     "weak": true
   }
 ]
