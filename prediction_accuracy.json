@@ -3,8 +3,8 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 1701,
-      "hit_rate_pct": 49.4
+      "n": 1711,
+      "hit_rate_pct": 49.3
     },
     {
       "horizon": "medium",
@@ -24,15 +24,15 @@
       "horizon": "short",
       "factor": "volume",
       "name": "成交量confirm",
-      "n": 385,
+      "n": 387,
       "hit_rate_pct": 48.1
     },
     {
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 419,
-      "hit_rate_pct": 49.2
+      "n": 422,
+      "hit_rate_pct": 49.1
     },
     {
       "horizon": "short",
@@ -45,15 +45,15 @@
       "horizon": "short",
       "factor": "bollinger",
       "name": "布林通道",
-      "n": 405,
-      "hit_rate_pct": 50.4
+      "n": 406,
+      "hit_rate_pct": 50.2
     },
     {
       "horizon": "short",
       "factor": "macd",
       "name": "MACD交叉",
-      "n": 352,
-      "hit_rate_pct": 50.9
+      "n": 357,
+      "hit_rate_pct": 50.4
     },
     {
       "horizon": "medium",
@@ -413,23 +413,22 @@
       "hit": true
     },
     {
-      "ticker": "0590.HK",
+      "ticker": "HIMX",
       "horizon": "short",
-      "made_date": "2026-11-30",
-      "made_price": 18.7,
-      "predicted_direction": "up",
-      "horizon_score": 2,
+      "made_date": "2026-12-01",
+      "made_price": 8.38,
+      "predicted_direction": "down",
+      "horizon_score": -1,
       "reasons": [
-        "RSI14 為 28.6，處於超賣區",
-        "股價跌破布林通道下軌，短線可能超跌"
+        "出現「上吊線」K線形態，屬於價格行為的反轉訊號"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-01",
-      "resolved_price": 18.41,
-      "actual_return_pct": -1.55,
+      "resolved_date": "2026-12-02",
+      "resolved_price": 8.11,
+      "actual_return_pct": -3.22,
       "actual_direction": "down",
-      "hit": false
+      "hit": true
     }
   ],
-  "total_pending": 94
+  "total_pending": 90
 }
