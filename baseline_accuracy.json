@@ -1,11 +1,11 @@
 {
-  "n": 4058,
-  "hits": 2009,
+  "n": 4059,
+  "hits": 2010,
   "hit_rate_pct": 49.5,
   "by_market": [
     {
       "market": "HK",
-      "n": 2229,
+      "n": 2230,
       "hit_rate_pct": 49.7
     },
     {
