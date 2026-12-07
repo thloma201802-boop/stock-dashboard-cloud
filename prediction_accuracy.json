@@ -3,8 +3,8 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 1765,
-      "hit_rate_pct": 49.3
+      "n": 1773,
+      "hit_rate_pct": 49.4
     },
     {
       "horizon": "medium",
@@ -31,28 +31,28 @@
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 445,
-      "hit_rate_pct": 49.4
+      "n": 448,
+      "hit_rate_pct": 49.3
     },
     {
       "horizon": "short",
       "factor": "rsi",
       "name": "RSI超買超賣",
-      "n": 505,
-      "hit_rate_pct": 49.7
-    },
-    {
-      "horizon": "short",
-      "factor": "bollinger",
-      "name": "布林通道",
-      "n": 415,
-      "hit_rate_pct": 50.1
+      "n": 506,
+      "hit_rate_pct": 49.8
     },
     {
       "horizon": "short",
       "factor": "macd",
       "name": "MACD交叉",
-      "n": 364,
+      "n": 366,
+      "hit_rate_pct": 50.3
+    },
+    {
+      "horizon": "short",
+      "factor": "bollinger",
+      "name": "布林通道",
+      "n": 418,
       "hit_rate_pct": 50.5
     },
     {
@@ -359,73 +359,74 @@
       "hit": true
     },
     {
-      "ticker": "3690.HK",
+      "ticker": "MSFT",
       "horizon": "short",
-      "made_date": "2026-12-03",
-      "made_price": 64.95,
+      "made_date": "2026-12-04",
+      "made_price": 451.84,
+      "predicted_direction": "up",
+      "horizon_score": 2,
+      "reasons": [
+        "RSI14 為 27.5，處於超賣區",
+        "股價跌破布林通道下軌，短線可能超跌"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-07",
+      "resolved_price": 458.57,
+      "actual_return_pct": 1.49,
+      "actual_direction": "up",
+      "hit": true
+    },
+    {
+      "ticker": "CVX",
+      "horizon": "short",
+      "made_date": "2026-12-04",
+      "made_price": 211.51,
       "predicted_direction": "down",
       "horizon_score": -1,
       "reasons": [
         "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-04",
-      "resolved_price": 63.95,
-      "actual_return_pct": -1.54,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "0590.HK",
-      "horizon": "short",
-      "made_date": "2026-12-03",
-      "made_price": 18.4,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "RSI14 為 29.1，處於超賣區"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-04",
-      "resolved_price": 18.07,
-      "actual_return_pct": -1.79,
-      "actual_direction": "down",
+      "resolved_date": "2026-12-07",
+      "resolved_price": 212.02,
+      "actual_return_pct": 0.24,
+      "actual_direction": "up",
       "hit": false
     },
     {
-      "ticker": "3988.HK",
+      "ticker": "ADM",
       "horizon": "short",
-      "made_date": "2026-12-03",
-      "made_price": 5.845,
-      "predicted_direction": "up",
-      "horizon_score": 1,
+      "made_date": "2026-12-04",
+      "made_price": 66.44,
+      "predicted_direction": "down",
+      "horizon_score": -1,
       "reasons": [
-        "股價跌破布林通道下軌，短線可能超跌"
+        "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-04",
-      "resolved_price": 5.875,
-      "actual_return_pct": 0.51,
-      "actual_direction": "up",
+      "resolved_date": "2026-12-07",
+      "resolved_price": 64.76,
+      "actual_return_pct": -2.53,
+      "actual_direction": "down",
       "hit": true
     },
     {
-      "ticker": "1658.HK",
+      "ticker": "CRWD",
       "horizon": "short",
-      "made_date": "2026-12-03",
-      "made_price": 5.315,
-      "predicted_direction": "up",
-      "horizon_score": 1,
+      "made_date": "2026-12-04",
+      "made_price": 264.885,
+      "predicted_direction": "down",
+      "horizon_score": -1,
       "reasons": [
-        "股價跌破布林通道下軌，短線可能超跌"
+        "股價突破布林通道上軌，短線可能過熱"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-04",
-      "resolved_price": 5.415,
-      "actual_return_pct": 1.88,
-      "actual_direction": "up",
+      "resolved_date": "2026-12-07",
+      "resolved_price": 245.47,
+      "actual_return_pct": -7.33,
+      "actual_direction": "down",
       "hit": true
     }
   ],
-  "total_pending": 92
+  "total_pending": 90
 }
