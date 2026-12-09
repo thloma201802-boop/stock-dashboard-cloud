@@ -3,8 +3,8 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 1808,
-      "hit_rate_pct": 49.2
+      "n": 1813,
+      "hit_rate_pct": 49.3
     },
     {
       "horizon": "medium",
@@ -24,15 +24,8 @@
       "horizon": "short",
       "factor": "volume",
       "name": "成交量confirm",
-      "n": 407,
-      "hit_rate_pct": 48.2
-    },
-    {
-      "horizon": "short",
-      "factor": "candlestick",
-      "name": "K線形態",
-      "n": 462,
-      "hit_rate_pct": 49.4
+      "n": 408,
+      "hit_rate_pct": 48.3
     },
     {
       "horizon": "short",
@@ -43,9 +36,16 @@
     },
     {
       "horizon": "short",
+      "factor": "candlestick",
+      "name": "K線形態",
+      "n": 464,
+      "hit_rate_pct": 49.6
+    },
+    {
+      "horizon": "short",
       "factor": "macd",
       "name": "MACD交叉",
-      "n": 374,
+      "n": 376,
       "hit_rate_pct": 50.0
     },
     {
@@ -403,44 +403,39 @@
       "hit": true
     },
     {
-      "ticker": "MSFT",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 543.45,
+      "ticker": "U",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 52.234,
       "predicted_direction": "up",
-      "horizon_score": 2,
+      "horizon_score": 1,
       "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢優於大盤 +12.7 個百分點",
-        "近期股價創高但 RSI 未同步創高（頂背離），留意動能減弱"
+        "出現「槌子線」K線形態，屬於價格行為的反轉訊號"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 476.38,
-      "actual_return_pct": -12.34,
-      "actual_direction": "down",
-      "hit": false
+      "resolved_date": "2026-12-09",
+      "resolved_price": 54.15,
+      "actual_return_pct": 3.67,
+      "actual_direction": "up",
+      "hit": true
     },
     {
-      "ticker": "NOK",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 8.215,
+      "ticker": "TSLA",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 365.11,
       "predicted_direction": "down",
-      "horizon_score": -3,
+      "horizon_score": -1,
       "reasons": [
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）",
-        "近60日走勢落後大盤 -20.6 個百分點"
+        "MACD 剛向下穿越訊號線"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 7.885,
-      "actual_return_pct": -4.02,
+      "resolved_date": "2026-12-09",
+      "resolved_price": 349.02,
+      "actual_return_pct": -4.41,
       "actual_direction": "down",
       "hit": true
     }
   ],
-  "total_pending": 83
+  "total_pending": 93
 }
