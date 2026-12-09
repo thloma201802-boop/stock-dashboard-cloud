@@ -3,14 +3,14 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 1791,
-      "hit_rate_pct": 49.6
+      "n": 1808,
+      "hit_rate_pct": 49.2
     },
     {
       "horizon": "medium",
       "label": "中線（20個交易日≈1個月）",
-      "n": 171,
-      "hit_rate_pct": 57.3
+      "n": 173,
+      "hit_rate_pct": 57.2
     },
     {
       "horizon": "long",
@@ -24,57 +24,57 @@
       "horizon": "short",
       "factor": "volume",
       "name": "成交量confirm",
-      "n": 404,
-      "hit_rate_pct": 48.3
-    },
-    {
-      "horizon": "short",
-      "factor": "rsi",
-      "name": "RSI超買超賣",
-      "n": 507,
-      "hit_rate_pct": 49.7
+      "n": 407,
+      "hit_rate_pct": 48.2
     },
     {
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 456,
-      "hit_rate_pct": 50.0
+      "n": 462,
+      "hit_rate_pct": 49.4
+    },
+    {
+      "horizon": "short",
+      "factor": "rsi",
+      "name": "RSI超買超賣",
+      "n": 509,
+      "hit_rate_pct": 49.5
     },
     {
       "horizon": "short",
       "factor": "macd",
       "name": "MACD交叉",
-      "n": 370,
-      "hit_rate_pct": 50.3
+      "n": 374,
+      "hit_rate_pct": 50.0
     },
     {
       "horizon": "short",
       "factor": "bollinger",
       "name": "布林通道",
-      "n": 422,
-      "hit_rate_pct": 50.7
-    },
-    {
-      "horizon": "medium",
-      "factor": "weekly_trend",
-      "name": "週線趨勢",
-      "n": 169,
-      "hit_rate_pct": 58.0
-    },
-    {
-      "horizon": "medium",
-      "factor": "sma_trend",
-      "name": "均線多空排列",
-      "n": 169,
-      "hit_rate_pct": 58.0
+      "n": 424,
+      "hit_rate_pct": 50.5
     },
     {
       "horizon": "medium",
       "factor": "relative_strength",
       "name": "相對大盤強弱",
-      "n": 138,
-      "hit_rate_pct": 58.0
+      "n": 139,
+      "hit_rate_pct": 57.6
+    },
+    {
+      "horizon": "medium",
+      "factor": "weekly_trend",
+      "name": "週線趨勢",
+      "n": 171,
+      "hit_rate_pct": 57.9
+    },
+    {
+      "horizon": "medium",
+      "factor": "sma_trend",
+      "name": "均線多空排列",
+      "n": 171,
+      "hit_rate_pct": 57.9
     },
     {
       "horizon": "medium",
@@ -87,11 +87,321 @@
       "horizon": "medium",
       "factor": "divergence",
       "name": "RSI背離",
-      "n": 39,
-      "hit_rate_pct": 69.2
+      "n": 40,
+      "hit_rate_pct": 70.0
     }
   ],
   "recent": [
+    {
+      "ticker": "1830.HK",
+      "horizon": "medium",
+      "made_date": "2026-11-11",
+      "made_price": 1.47,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
+        "近60日走勢優於大盤 +13.8 個百分點",
+        "50日均線在200日均線之下（空頭排列）"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 1.335,
+      "actual_return_pct": -9.18,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "0868.HK",
+      "horizon": "medium",
+      "made_date": "2026-11-11",
+      "made_price": 8.34,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "近期股價創低但 RSI 未同步創低（底背離），留意止跌訊號",
+        "週線均線已轉空頭，日線訊號可能只是短線反彈",
+        "50日均線在200日均線之下（空頭排列）"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 7.455,
+      "actual_return_pct": -10.61,
+      "actual_direction": "down",
+      "hit": true
+    },
+    {
+      "ticker": "1898.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 9.835,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "價格上漲且成交量放大、OBV 走升，量價同步確認"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 9.725,
+      "actual_return_pct": -1.12,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "3690.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 67.95,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "MACD 剛向上穿越訊號線"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 67.1,
+      "actual_return_pct": -1.25,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "6060.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 8.54,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "出現「槌子線」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 8.44,
+      "actual_return_pct": -1.17,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "0590.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 18.1,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "RSI14 為 28.8，處於超賣區"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 17.51,
+      "actual_return_pct": -3.26,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "3988.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 5.685,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "股價跌破布林通道下軌，短線可能超跌"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 5.645,
+      "actual_return_pct": -0.7,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "0700.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 349.8,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "MACD 剛向上穿越訊號線"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 348.4,
+      "actual_return_pct": -0.4,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "0020.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 1.01,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "出現「看漲吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 0.995,
+      "actual_return_pct": -1.49,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "1211.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 55.05,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "RSI14 為 29.2，處於超賣區"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 53.5,
+      "actual_return_pct": -2.82,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "9888.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 61.95,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "價格下跌且成交量放大、OBV 走弱，賣壓有量能支撐"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 62.1,
+      "actual_return_pct": 0.24,
+      "actual_direction": "up",
+      "hit": false
+    },
+    {
+      "ticker": "2282.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 9.575,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "股價跌破布林通道下軌，短線可能超跌"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 9.56,
+      "actual_return_pct": -0.16,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "1928.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 10.15,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "MACD 剛向上穿越訊號線"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 10.19,
+      "actual_return_pct": 0.39,
+      "actual_direction": "up",
+      "hit": true
+    },
+    {
+      "ticker": "9633.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 47.0,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 47.68,
+      "actual_return_pct": 1.45,
+      "actual_direction": "up",
+      "hit": false
+    },
+    {
+      "ticker": "0285.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 17.48,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "出現「槌子線」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 17.04,
+      "actual_return_pct": -2.52,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "0388.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 369.0,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "出現「看漲吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 368.2,
+      "actual_return_pct": -0.22,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "6098.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 4.815,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "MACD 剛向上穿越訊號線"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 4.715,
+      "actual_return_pct": -2.08,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "3750.HK",
+      "horizon": "short",
+      "made_date": "2026-12-08",
+      "made_price": 296.2,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "價格下跌且成交量放大、OBV 走弱，賣壓有量能支撐"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-09",
+      "resolved_price": 289.2,
+      "actual_return_pct": -2.36,
+      "actual_direction": "down",
+      "hit": true
+    },
     {
       "ticker": "MSFT",
       "horizon": "medium",
@@ -130,349 +440,7 @@
       "actual_return_pct": -4.02,
       "actual_direction": "down",
       "hit": true
-    },
-    {
-      "ticker": "HPE",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 48.03,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢落後大盤 -15.2 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 47.27,
-      "actual_return_pct": -1.58,
-      "actual_direction": "down",
-      "hit": false
-    },
-    {
-      "ticker": "DELL",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 346.975,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢落後大盤 -26.3 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 343.5,
-      "actual_return_pct": -1.0,
-      "actual_direction": "down",
-      "hit": false
-    },
-    {
-      "ticker": "NTAP",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 177.355,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢落後大盤 -11.3 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 177.02,
-      "actual_return_pct": -0.19,
-      "actual_direction": "down",
-      "hit": false
-    },
-    {
-      "ticker": "HPQ",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 28.785,
-      "predicted_direction": "up",
-      "horizon_score": 2,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 31.165,
-      "actual_return_pct": 8.27,
-      "actual_direction": "up",
-      "hit": true
-    },
-    {
-      "ticker": "SMCI",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 28.89,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢落後大盤 -24.5 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 22.34,
-      "actual_return_pct": -22.67,
-      "actual_direction": "down",
-      "hit": false
-    },
-    {
-      "ticker": "HIMX",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 8.575,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "50日均線在200日均線之上（多頭排列）",
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "近60日走勢落後大盤 -40.7 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 7.41,
-      "actual_return_pct": -13.59,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "U",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 52.02,
-      "predicted_direction": "up",
-      "horizon_score": 3,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢優於大盤 +15.5 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 52.234,
-      "actual_return_pct": 0.41,
-      "actual_direction": "up",
-      "hit": true
-    },
-    {
-      "ticker": "INTC",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 58.565,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢落後大盤 -39.8 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 55.215,
-      "actual_return_pct": -5.72,
-      "actual_direction": "down",
-      "hit": false
-    },
-    {
-      "ticker": "GOOGL",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 289.8,
-      "predicted_direction": "down",
-      "horizon_score": -3,
-      "reasons": [
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）",
-        "近60日走勢落後大盤 -13.2 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 285.15,
-      "actual_return_pct": -1.6,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "AAPL",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 350.6,
-      "predicted_direction": "up",
-      "horizon_score": 2,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢優於大盤 +17.6 個百分點",
-        "近期股價創高但 RSI 未同步創高（頂背離），留意動能減弱"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 352.995,
-      "actual_return_pct": 0.68,
-      "actual_direction": "up",
-      "hit": true
-    },
-    {
-      "ticker": "TSM",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 390.52,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢落後大盤 -5.4 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 339.21,
-      "actual_return_pct": -13.14,
-      "actual_direction": "down",
-      "hit": false
-    },
-    {
-      "ticker": "BABA",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 105.5,
-      "predicted_direction": "down",
-      "horizon_score": -3,
-      "reasons": [
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）",
-        "近60日走勢落後大盤 -11.8 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 86.992,
-      "actual_return_pct": -17.54,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "CVX",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 210.21,
-      "predicted_direction": "up",
-      "horizon_score": 3,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢優於大盤 +8.1 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 213.015,
-      "actual_return_pct": 1.33,
-      "actual_direction": "up",
-      "hit": true
-    },
-    {
-      "ticker": "META",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 641.22,
-      "predicted_direction": "up",
-      "horizon_score": 3,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢優於大盤 +11.7 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 661.61,
-      "actual_return_pct": 3.18,
-      "actual_direction": "up",
-      "hit": true
-    },
-    {
-      "ticker": "KO",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 95.791,
-      "predicted_direction": "up",
-      "horizon_score": 3,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢優於大盤 +12.2 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 97.07,
-      "actual_return_pct": 1.34,
-      "actual_direction": "up",
-      "hit": true
-    },
-    {
-      "ticker": "TSLA",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 377.6,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "近60日走勢優於大盤 +13.3 個百分點",
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 365.11,
-      "actual_return_pct": -3.31,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "JD",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 28.315,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "近期股價創低但 RSI 未同步創低（底背離），留意止跌訊號",
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 26.18,
-      "actual_return_pct": -7.54,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "NVDA",
-      "horizon": "medium",
-      "made_date": "2026-11-09",
-      "made_price": 176.75,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
-        "50日均線在200日均線之上（多頭排列）",
-        "近60日走勢落後大盤 -18.5 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-08",
-      "resolved_price": 130.105,
-      "actual_return_pct": -26.39,
-      "actual_direction": "down",
-      "hit": false
     }
   ],
-  "total_pending": 90
+  "total_pending": 83
 }
