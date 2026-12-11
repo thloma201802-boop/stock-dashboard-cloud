@@ -3,14 +3,14 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 1839,
-      "hit_rate_pct": 49.2
+      "n": 1851,
+      "hit_rate_pct": 49.0
     },
     {
       "horizon": "medium",
       "label": "中線（20個交易日≈1個月）",
-      "n": 209,
-      "hit_rate_pct": 59.3
+      "n": 210,
+      "hit_rate_pct": 59.0
     },
     {
       "horizon": "long",
@@ -24,29 +24,29 @@
       "horizon": "short",
       "factor": "volume",
       "name": "成交量confirm",
-      "n": 416,
-      "hit_rate_pct": 48.3
+      "n": 417,
+      "hit_rate_pct": 48.4
     },
     {
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 473,
-      "hit_rate_pct": 49.0
+      "n": 481,
+      "hit_rate_pct": 48.6
     },
     {
       "horizon": "short",
       "factor": "macd",
       "name": "MACD交叉",
-      "n": 384,
-      "hit_rate_pct": 49.5
+      "n": 386,
+      "hit_rate_pct": 49.2
     },
     {
       "horizon": "short",
       "factor": "rsi",
       "name": "RSI超買超賣",
-      "n": 511,
-      "hit_rate_pct": 49.7
+      "n": 512,
+      "hit_rate_pct": 49.6
     },
     {
       "horizon": "short",
@@ -59,22 +59,22 @@
       "horizon": "medium",
       "factor": "relative_strength",
       "name": "相對大盤強弱",
-      "n": 165,
-      "hit_rate_pct": 58.8
+      "n": 166,
+      "hit_rate_pct": 58.4
     },
     {
       "horizon": "medium",
       "factor": "weekly_trend",
       "name": "週線趨勢",
-      "n": 207,
-      "hit_rate_pct": 59.9
+      "n": 208,
+      "hit_rate_pct": 59.6
     },
     {
       "horizon": "medium",
       "factor": "sma_trend",
       "name": "均線多空排列",
-      "n": 207,
-      "hit_rate_pct": 59.9
+      "n": 208,
+      "hit_rate_pct": 59.6
     },
     {
       "horizon": "medium",
@@ -351,6 +351,25 @@
       "hit": false
     },
     {
+      "ticker": "ADM",
+      "horizon": "medium",
+      "made_date": "2026-11-11",
+      "made_price": 69.918,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "週線均線也維持多頭排列，日線訊號較不易是單純雜訊",
+        "50日均線在200日均線之上（多頭排列）",
+        "近60日走勢落後大盤 -14.2 個百分點"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-10",
+      "resolved_price": 63.06,
+      "actual_return_pct": -9.81,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
       "ticker": "1810.HK",
       "horizon": "medium",
       "made_date": "2026-11-12",
@@ -427,25 +446,7 @@
       "actual_return_pct": -17.12,
       "actual_direction": "down",
       "hit": true
-    },
-    {
-      "ticker": "6060.HK",
-      "horizon": "medium",
-      "made_date": "2026-11-12",
-      "made_price": 9.63,
-      "predicted_direction": "down",
-      "horizon_score": -2,
-      "reasons": [
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-10",
-      "resolved_price": 8.365,
-      "actual_return_pct": -13.14,
-      "actual_direction": "down",
-      "hit": true
     }
   ],
-  "total_pending": 93
+  "total_pending": 94
 }
