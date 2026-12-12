@@ -3,14 +3,14 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 1851,
+      "n": 1852,
       "hit_rate_pct": 49.0
     },
     {
       "horizon": "medium",
       "label": "中線（20個交易日≈1個月）",
-      "n": 210,
-      "hit_rate_pct": 59.0
+      "n": 211,
+      "hit_rate_pct": 58.8
     },
     {
       "horizon": "long",
@@ -31,8 +31,8 @@
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 481,
-      "hit_rate_pct": 48.6
+      "n": 482,
+      "hit_rate_pct": 48.5
     },
     {
       "horizon": "short",
@@ -66,15 +66,15 @@
       "horizon": "medium",
       "factor": "weekly_trend",
       "name": "週線趨勢",
-      "n": 208,
-      "hit_rate_pct": 59.6
+      "n": 209,
+      "hit_rate_pct": 59.3
     },
     {
       "horizon": "medium",
       "factor": "sma_trend",
       "name": "均線多空排列",
-      "n": 208,
-      "hit_rate_pct": 59.6
+      "n": 209,
+      "hit_rate_pct": 59.3
     },
     {
       "horizon": "medium",
@@ -351,6 +351,23 @@
       "hit": false
     },
     {
+      "ticker": "3319.HK",
+      "horizon": "short",
+      "made_date": "2026-12-10",
+      "made_price": 1.82,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "出現「流星線」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-11",
+      "resolved_price": 1.82,
+      "actual_return_pct": 0.0,
+      "actual_direction": "up",
+      "hit": false
+    },
+    {
       "ticker": "ADM",
       "horizon": "medium",
       "made_date": "2026-11-11",
@@ -426,27 +443,7 @@
       "actual_return_pct": -5.71,
       "actual_direction": "down",
       "hit": true
-    },
-    {
-      "ticker": "0968.HK",
-      "horizon": "medium",
-      "made_date": "2026-11-12",
-      "made_price": 2.015,
-      "predicted_direction": "down",
-      "horizon_score": -2,
-      "reasons": [
-        "近期股價創低但 RSI 未同步創低（底背離），留意止跌訊號",
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）",
-        "近60日走勢落後大盤 -9.0 個百分點"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-10",
-      "resolved_price": 1.67,
-      "actual_return_pct": -17.12,
-      "actual_direction": "down",
-      "hit": true
     }
   ],
-  "total_pending": 94
+  "total_pending": 93
 }
