@@ -3,8 +3,8 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 1893,
-      "hit_rate_pct": 48.8
+      "n": 1905,
+      "hit_rate_pct": 48.7
     },
     {
       "horizon": "medium",
@@ -31,29 +31,29 @@
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 496,
-      "hit_rate_pct": 48.2
-    },
-    {
-      "horizon": "short",
-      "factor": "macd",
-      "name": "MACD交叉",
-      "n": 397,
-      "hit_rate_pct": 49.6
+      "n": 499,
+      "hit_rate_pct": 48.3
     },
     {
       "horizon": "short",
       "factor": "rsi",
       "name": "RSI超買超賣",
-      "n": 513,
-      "hit_rate_pct": 49.7
+      "n": 516,
+      "hit_rate_pct": 49.4
+    },
+    {
+      "horizon": "short",
+      "factor": "macd",
+      "name": "MACD交叉",
+      "n": 403,
+      "hit_rate_pct": 49.6
     },
     {
       "horizon": "short",
       "factor": "bollinger",
       "name": "布林通道",
-      "n": 433,
-      "hit_rate_pct": 50.1
+      "n": 435,
+      "hit_rate_pct": 49.9
     },
     {
       "horizon": "medium",
@@ -284,159 +284,160 @@
       "hit": true
     },
     {
-      "ticker": "0388.HK",
-      "horizon": "medium",
-      "made_date": "2026-11-16",
-      "made_price": 380.2,
-      "predicted_direction": "down",
-      "horizon_score": -2,
-      "reasons": [
-        "週線均線已轉空頭，日線訊號可能只是短線反彈",
-        "50日均線在200日均線之下（空頭排列）"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 356.8,
-      "actual_return_pct": -6.15,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "0968.HK",
+      "ticker": "MSFT",
       "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 1.635,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "出現「上吊線」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 1.765,
-      "actual_return_pct": 7.95,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "2097.HK",
-      "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 178.9,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "出現「上吊線」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 204.8,
-      "actual_return_pct": 14.48,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "1658.HK",
-      "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 5.295,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "出現「流星線」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 5.17,
-      "actual_return_pct": -2.36,
-      "actual_direction": "down",
-      "hit": true
-    },
-    {
-      "ticker": "0020.HK",
-      "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 0.97,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "MACD 剛向下穿越訊號線"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 1.03,
-      "actual_return_pct": 6.19,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "1211.HK",
-      "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 54.9,
+      "made_date": "2026-12-14",
+      "made_price": 428.19,
       "predicted_direction": "up",
       "horizon_score": 1,
       "reasons": [
-        "MACD 剛向上穿越訊號線"
+        "RSI14 為 29.1，處於超賣區"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 59.4,
-      "actual_return_pct": 8.2,
-      "actual_direction": "up",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 426.545,
+      "actual_return_pct": -0.38,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "U",
+      "horizon": "short",
+      "made_date": "2026-12-14",
+      "made_price": 49.65,
+      "predicted_direction": "down",
+      "horizon_score": -2,
+      "reasons": [
+        "MACD 剛向下穿越訊號線",
+        "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 48.57,
+      "actual_return_pct": -2.18,
+      "actual_direction": "down",
       "hit": true
     },
     {
-      "ticker": "9992.HK",
+      "ticker": "GOOGL",
       "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 132.0,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "出現「流星線」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 138.2,
-      "actual_return_pct": 4.7,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "9633.HK",
-      "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 48.72,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "股價突破布林通道上軌，短線可能過熱"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 48.76,
-      "actual_return_pct": 0.08,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "1919.HK",
-      "horizon": "short",
-      "made_date": "2026-12-11",
-      "made_price": 17.15,
+      "made_date": "2026-12-14",
+      "made_price": 266.59,
       "predicted_direction": "down",
       "horizon_score": -1,
       "reasons": [
         "MACD 剛向下穿越訊號線"
       ],
       "status": "resolved",
-      "resolved_date": "2026-12-14",
-      "resolved_price": 16.8,
-      "actual_return_pct": -2.04,
+      "resolved_date": "2026-12-15",
+      "resolved_price": 266.25,
+      "actual_return_pct": -0.13,
       "actual_direction": "down",
       "hit": true
+    },
+    {
+      "ticker": "AAPL",
+      "horizon": "short",
+      "made_date": "2026-12-14",
+      "made_price": 332.67,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "股價跌破布林通道下軌，短線可能超跌"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 330.427,
+      "actual_return_pct": -0.67,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "CVX",
+      "horizon": "short",
+      "made_date": "2026-12-14",
+      "made_price": 196.88,
+      "predicted_direction": "up",
+      "horizon_score": 2,
+      "reasons": [
+        "RSI14 為 28.6，處於超賣區",
+        "股價跌破布林通道下軌，短線可能超跌"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 193.42,
+      "actual_return_pct": -1.76,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "META",
+      "horizon": "short",
+      "made_date": "2026-12-14",
+      "made_price": 659.14,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 671.623,
+      "actual_return_pct": 1.89,
+      "actual_direction": "up",
+      "hit": false
+    },
+    {
+      "ticker": "ADM",
+      "horizon": "short",
+      "made_date": "2026-12-14",
+      "made_price": 61.47,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "RSI14 為 24.5，處於超賣區"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 61.06,
+      "actual_return_pct": -0.67,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "FUTU",
+      "horizon": "short",
+      "made_date": "2026-12-14",
+      "made_price": 88.37,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 88.04,
+      "actual_return_pct": -0.37,
+      "actual_direction": "down",
+      "hit": true
+    },
+    {
+      "ticker": "CRWD",
+      "horizon": "short",
+      "made_date": "2026-12-14",
+      "made_price": 227.34,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "MACD 剛向下穿越訊號線"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-15",
+      "resolved_price": 234.355,
+      "actual_return_pct": 3.09,
+      "actual_direction": "up",
+      "hit": false
     }
   ],
-  "total_pending": 92
+  "total_pending": 87
 }
