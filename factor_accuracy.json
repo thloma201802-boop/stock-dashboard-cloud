@@ -89,7 +89,7 @@
     "horizon": "short",
     "horizon_days": 10,
     "events": 3287,
-    "hit_rate_pct": 48.4,
+    "hit_rate_pct": 48.3,
     "avg_return_when_fired_pct": -0.29,
     "avg_return_baseline_pct": 0.61,
     "edge_pct": -0.91,
@@ -116,7 +116,7 @@
     "hit_rate_pct": 46.8,
     "avg_return_when_fired_pct": -1.12,
     "avg_return_baseline_pct": 1.32,
-    "edge_pct": -2.43,
+    "edge_pct": -2.44,
     "weak": true
   }
 ]
