@@ -1,6 +1,6 @@
 {
-  "n": 4802,
-  "hits": 2402,
+  "n": 4833,
+  "hits": 2416,
   "hit_rate_pct": 50.0,
   "by_market": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "market": "US",
-      "n": 2139,
-      "hit_rate_pct": 51.3
+      "n": 2170,
+      "hit_rate_pct": 51.2
     }
   ]
 }
