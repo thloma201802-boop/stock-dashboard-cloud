@@ -1,12 +1,12 @@
 {
-  "n": 5045,
-  "hits": 2518,
+  "n": 5046,
+  "hits": 2519,
   "hit_rate_pct": 49.9,
   "by_market": [
     {
       "market": "HK",
-      "n": 2782,
-      "hit_rate_pct": 49.2
+      "n": 2783,
+      "hit_rate_pct": 49.3
     },
     {
       "market": "US",
