@@ -3,8 +3,8 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 2109,
-      "hit_rate_pct": 48.9
+      "n": 2112,
+      "hit_rate_pct": 48.8
     },
     {
       "horizon": "medium",
@@ -24,15 +24,15 @@
       "horizon": "short",
       "factor": "volume",
       "name": "成交量confirm",
-      "n": 449,
-      "hit_rate_pct": 48.6
+      "n": 450,
+      "hit_rate_pct": 48.4
     },
     {
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 593,
-      "hit_rate_pct": 48.9
+      "n": 595,
+      "hit_rate_pct": 48.7
     },
     {
       "horizon": "short",
@@ -213,6 +213,57 @@
       "hit": true
     },
     {
+      "ticker": "INTC",
+      "horizon": "short",
+      "made_date": "2026-12-28",
+      "made_price": 57.795,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "出現「看漲吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-29",
+      "resolved_price": 57.525,
+      "actual_return_pct": -0.47,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "TSM",
+      "horizon": "short",
+      "made_date": "2026-12-28",
+      "made_price": 345.84,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "出現「槌子線」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-29",
+      "resolved_price": 343.99,
+      "actual_return_pct": -0.53,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
+      "ticker": "JD",
+      "horizon": "short",
+      "made_date": "2026-12-28",
+      "made_price": 27.42,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "價格上漲且成交量放大、OBV 走升，量價同步確認"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-29",
+      "resolved_price": 26.82,
+      "actual_return_pct": -2.19,
+      "actual_direction": "down",
+      "hit": false
+    },
+    {
       "ticker": "6060.HK",
       "horizon": "short",
       "made_date": "2026-12-24",
@@ -381,58 +432,7 @@
       "actual_return_pct": 0.32,
       "actual_direction": "up",
       "hit": false
-    },
-    {
-      "ticker": "3319.HK",
-      "horizon": "short",
-      "made_date": "2026-12-24",
-      "made_price": 2.305,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "RSI14 為 70.6，處於超買區"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-28",
-      "resolved_price": 2.365,
-      "actual_return_pct": 2.6,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "1799.HK",
-      "horizon": "short",
-      "made_date": "2026-12-24",
-      "made_price": 3.83,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "出現「上吊線」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-28",
-      "resolved_price": 3.855,
-      "actual_return_pct": 0.65,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "HIMX",
-      "horizon": "short",
-      "made_date": "2026-12-24",
-      "made_price": 7.76,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "出現「流星線」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-28",
-      "resolved_price": 7.66,
-      "actual_return_pct": -1.29,
-      "actual_direction": "down",
-      "hit": true
     }
   ],
-  "total_pending": 76
+  "total_pending": 81
 }
