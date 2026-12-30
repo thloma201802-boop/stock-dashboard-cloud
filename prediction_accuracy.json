@@ -3,8 +3,8 @@
     {
       "horizon": "short",
       "label": "短線（下一個交易日）",
-      "n": 2119,
-      "hit_rate_pct": 48.8
+      "n": 2122,
+      "hit_rate_pct": 48.9
     },
     {
       "horizon": "medium",
@@ -31,7 +31,7 @@
       "horizon": "short",
       "factor": "candlestick",
       "name": "K線形態",
-      "n": 597,
+      "n": 599,
       "hit_rate_pct": 48.7
     },
     {
@@ -45,8 +45,8 @@
       "horizon": "short",
       "factor": "macd",
       "name": "MACD交叉",
-      "n": 445,
-      "hit_rate_pct": 49.9
+      "n": 446,
+      "hit_rate_pct": 50.0
     },
     {
       "horizon": "short",
@@ -125,6 +125,57 @@
       "actual_return_pct": 0.41,
       "actual_direction": "up",
       "hit": false
+    },
+    {
+      "ticker": "HPE",
+      "horizon": "short",
+      "made_date": "2026-12-29",
+      "made_price": 49.515,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-30",
+      "resolved_price": 49.77,
+      "actual_return_pct": 0.51,
+      "actual_direction": "up",
+      "hit": false
+    },
+    {
+      "ticker": "SMCI",
+      "horizon": "short",
+      "made_date": "2026-12-29",
+      "made_price": 26.54,
+      "predicted_direction": "down",
+      "horizon_score": -1,
+      "reasons": [
+        "出現「流星線」K線形態，屬於價格行為的反轉訊號"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-30",
+      "resolved_price": 26.045,
+      "actual_return_pct": -1.87,
+      "actual_direction": "down",
+      "hit": true
+    },
+    {
+      "ticker": "KO",
+      "horizon": "short",
+      "made_date": "2026-12-29",
+      "made_price": 94.505,
+      "predicted_direction": "up",
+      "horizon_score": 1,
+      "reasons": [
+        "MACD 剛向上穿越訊號線"
+      ],
+      "status": "resolved",
+      "resolved_date": "2026-12-30",
+      "resolved_price": 94.558,
+      "actual_return_pct": 0.06,
+      "actual_direction": "up",
+      "hit": true
     },
     {
       "ticker": "0590.HK",
@@ -381,58 +432,7 @@
       "actual_return_pct": -1.07,
       "actual_direction": "down",
       "hit": true
-    },
-    {
-      "ticker": "6060.HK",
-      "horizon": "short",
-      "made_date": "2026-12-24",
-      "made_price": 8.075,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "MACD 剛向上穿越訊號線"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-28",
-      "resolved_price": 8.04,
-      "actual_return_pct": -0.43,
-      "actual_direction": "down",
-      "hit": false
-    },
-    {
-      "ticker": "0590.HK",
-      "horizon": "short",
-      "made_date": "2026-12-24",
-      "made_price": 18.6,
-      "predicted_direction": "down",
-      "horizon_score": -1,
-      "reasons": [
-        "出現「看跌吞噬」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-28",
-      "resolved_price": 18.9,
-      "actual_return_pct": 1.61,
-      "actual_direction": "up",
-      "hit": false
-    },
-    {
-      "ticker": "0020.HK",
-      "horizon": "short",
-      "made_date": "2026-12-24",
-      "made_price": 1.005,
-      "predicted_direction": "up",
-      "horizon_score": 1,
-      "reasons": [
-        "出現「看漲吞噬」K線形態，屬於價格行為的反轉訊號"
-      ],
-      "status": "resolved",
-      "resolved_date": "2026-12-28",
-      "resolved_price": 0.95,
-      "actual_return_pct": -5.47,
-      "actual_direction": "down",
-      "hit": false
     }
   ],
-  "total_pending": 84
+  "total_pending": 89
 }
