@@ -4,7 +4,7 @@
     "name": "週線趨勢",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 19740,
+    "events": 19779,
     "hit_rate_pct": 53.5,
     "avg_return_when_fired_pct": 1.06,
     "avg_return_baseline_pct": 1.36,
@@ -16,11 +16,11 @@
     "name": "相對大盤強弱",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 22543,
-    "hit_rate_pct": 53.2,
-    "avg_return_when_fired_pct": 1.03,
+    "events": 22551,
+    "hit_rate_pct": 53.3,
+    "avg_return_when_fired_pct": 1.04,
     "avg_return_baseline_pct": 1.36,
-    "edge_pct": -0.33,
+    "edge_pct": -0.32,
     "weak": true
   },
   {
@@ -28,7 +28,7 @@
     "name": "均線多空排列",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 19045,
+    "events": 19054,
     "hit_rate_pct": 53.5,
     "avg_return_when_fired_pct": 1.01,
     "avg_return_baseline_pct": 1.36,
@@ -40,11 +40,11 @@
     "name": "布林通道",
     "horizon": "short",
     "horizon_days": 10,
-    "events": 3456,
+    "events": 3457,
     "hit_rate_pct": 51.9,
-    "avg_return_when_fired_pct": 0.19,
+    "avg_return_when_fired_pct": 0.2,
     "avg_return_baseline_pct": 0.72,
-    "edge_pct": -0.53,
+    "edge_pct": -0.52,
     "weak": true
   },
   {
@@ -52,11 +52,11 @@
     "name": "均線黃金/死亡交叉",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 627,
-    "hit_rate_pct": 51.5,
-    "avg_return_when_fired_pct": 0.79,
+    "events": 626,
+    "hit_rate_pct": 51.4,
+    "avg_return_when_fired_pct": 0.78,
     "avg_return_baseline_pct": 1.36,
-    "edge_pct": -0.57,
+    "edge_pct": -0.58,
     "weak": true
   },
   {
@@ -64,11 +64,23 @@
     "name": "成交量confirm",
     "horizon": "short",
     "horizon_days": 10,
-    "events": 5603,
+    "events": 5602,
     "hit_rate_pct": 49.0,
-    "avg_return_when_fired_pct": 0.08,
+    "avg_return_when_fired_pct": 0.06,
     "avg_return_baseline_pct": 0.72,
-    "edge_pct": -0.64,
+    "edge_pct": -0.65,
+    "weak": true
+  },
+  {
+    "factor": "macd",
+    "name": "MACD交叉",
+    "horizon": "short",
+    "horizon_days": 10,
+    "events": 2811,
+    "hit_rate_pct": 48.2,
+    "avg_return_when_fired_pct": -0.28,
+    "avg_return_baseline_pct": 0.72,
+    "edge_pct": -1.0,
     "weak": true
   },
   {
@@ -80,19 +92,7 @@
     "hit_rate_pct": 48.9,
     "avg_return_when_fired_pct": -0.28,
     "avg_return_baseline_pct": 0.72,
-    "edge_pct": -0.99,
-    "weak": true
-  },
-  {
-    "factor": "macd",
-    "name": "MACD交叉",
-    "horizon": "short",
-    "horizon_days": 10,
-    "events": 2806,
-    "hit_rate_pct": 48.0,
-    "avg_return_when_fired_pct": -0.31,
-    "avg_return_baseline_pct": 0.72,
-    "edge_pct": -1.02,
+    "edge_pct": -1.0,
     "weak": true
   },
   {
@@ -100,11 +100,11 @@
     "name": "RSI超買超賣",
     "horizon": "short",
     "horizon_days": 10,
-    "events": 3836,
-    "hit_rate_pct": 50.7,
-    "avg_return_when_fired_pct": -0.53,
+    "events": 3825,
+    "hit_rate_pct": 51.2,
+    "avg_return_when_fired_pct": -0.47,
     "avg_return_baseline_pct": 0.72,
-    "edge_pct": -1.24,
+    "edge_pct": -1.19,
     "weak": true
   },
   {
@@ -112,11 +112,11 @@
     "name": "RSI背離",
     "horizon": "medium",
     "horizon_days": 20,
-    "events": 7033,
+    "events": 7045,
     "hit_rate_pct": 46.8,
-    "avg_return_when_fired_pct": -1.18,
+    "avg_return_when_fired_pct": -1.16,
     "avg_return_baseline_pct": 1.36,
-    "edge_pct": -2.55,
+    "edge_pct": -2.52,
     "weak": true
   }
 ]
